@@ -1,4 +1,3 @@
-## Extractor
 Click **Tools -> BlendShare -> BlendShapes Extractor** to open Blendshapes extractor.
 
 <img width="688" height="516" alt="image" src="https://github.com/user-attachments/assets/a2386eb6-2597-4db1-8dd0-5a9395610fec" />
