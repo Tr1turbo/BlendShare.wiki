@@ -34,3 +34,10 @@ Click **Tools -> BlendShare -> BlendShapes Extractor** to open Blendshapes extra
 - `Deselect to End` will toggle off blendshapes from the current position to the end.
 - Click `Select from Here`, then right-click and select `Select to Here` to toggle on blendshapes from the current position to the selected end.
 
+### What information extrcted from fbx is stored inside the BlendShare asset?
+- Blendshape Vertex Offsets:
+  Each array storing vertex offsets for a blendshape in the original vertex order.  
+- Reference to Original FBX Object & Mesh:
+  Stores only the GUID, not the actual asset.  
+- Unity Vertex Count & Hash:
+  Calculated from the Unity mesh to check consistency.
